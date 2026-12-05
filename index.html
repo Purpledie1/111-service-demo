@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="theme-color" content="#f3f2ee">
+  <title>111 Сервис — автосервис в Иркутске · демоверсия</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="config.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="brand" viewBox="0 0 81 43"><path fill="currentColor" d="M7 2h20l-8 39H4l6-28H2zm26 0h20l-8 39H30l6-28h-8zm26 0h20l-8 39H56l6-28h-8z"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="m8 3 2 5-2.6 2.4a14.7 14.7 0 0 0 6.2 6.2L16 14l5 2c1 4-1.6 6.4-5.3 5.1A21 21 0 0 1 2.9 8.3C1.6 4.6 4 2 8 3Z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 12-7 12S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.4"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="prev" viewBox="0 0 24 24"><path d="m14 5-7 7 7 7"/></symbol>
+  <symbol id="next" viewBox="0 0 24 24"><path d="m10 5 7 7-7 7"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+</svg>
+<a class="skip" href="#main">К содержанию</a>
+<header class="wrap header" id="top">
+  <a class="wordmark" href="#top" aria-label="111 Сервис, в начало"><svg aria-hidden="true"><use href="#brand"/></svg><span>Сервис</span></a>
+  <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span>Меню</span><i aria-hidden="true"></i></button>
+  <nav id="primary-nav" aria-label="Основная навигация"><a href="#services">Услуги</a><a href="#about">О сервисе</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a></nav>
+  <a class="head-phone" data-link="phone"><svg class="icon"><use href="#phone"/></svg><span data-text="phone"></span></a>
+</header>
+<main id="main">
+<section class="hero wrap" aria-labelledby="headline">
+  <div class="hero-copy">
+    <div class="eyeline"><i></i> Ремонт и обслуживание</div>
+    <h1 id="headline">Автосервис<br><span data-text="cityPhrase"></span><span class="period">.</span></h1>
+    <p class="lead" data-text="intro"></p>
+    <div class="actions"><a class="button red" data-link="phone"><svg class="icon"><use href="#phone"/></svg>Позвонить в сервис</a><a class="textlink" href="#services">Все услуги</a></div>
+    <div class="location-line"><span><svg class="icon"><use href="#pin"/></svg><span data-text="street"></span></span><span><svg class="icon"><use href="#clock"/></svg><span data-text="hours"></span></span></div>
+  </div>
+  <figure class="hero-figure">
+    <button class="hero-image" id="expand-photo" aria-label="Увеличить фотографию"><img id="hero-photo" fetchpriority="high" width="1440" height="960" alt=""><span class="expand"><svg class="icon"><use href="#expand"/></svg></span></button>
+    <figcaption class="filmbar">
+      <div class="frame-number"><b id="slide-number">01</b><span id="slide-total"></span></div>
+      <span class="film-title" id="slide-title" aria-live="polite"></span>
+      <div class="film-controls"><button data-slide="-1" aria-label="Предыдущий кадр"><svg class="icon"><use href="#prev"/></svg></button><button data-slide="1" aria-label="Следующий кадр"><svg class="icon"><use href="#next"/></svg></button></div>
+    </figcaption>
+    <div class="photo-note">Иллюстративная фотосерия</div>
+  </figure>
+</section>
+<section class="catalog section wrap" id="services" aria-labelledby="services-title">
+  <div class="section-head"><h2 id="services-title">Услуги<span class="period">.</span></h2><span class="mono" id="service-count"></span></div>
+  <div class="service-grid">
+    <figure class="service-figure"><img id="service-photo" loading="lazy" width="720" height="480" alt=""><figcaption class="small-caption" id="service-caption"></figcaption></figure>
+    <div id="service-list"></div>
+  </div>
+</section>
+<section id="about" class="about" aria-labelledby="about-title">
+ <div class="wrap about-grid"><div class="about-copy"><h2 id="about-title">Мастерская<br><span data-text="streetPhrase"></span><span class="period">.</span></h2><p data-text="about"></p><a class="textlink" data-link="photos">Фотографии сервиса на Картах</a></div>
+ <figure class="about-shot"><img data-photo="bay" loading="lazy" width="720" height="480" alt=""><figcaption class="small-caption">Ремонтный бокс · Иллюстрация</figcaption></figure></div>
+</section>
+<section class="china wrap section" aria-labelledby="china-title">
+ <figure><img data-photo="electric" loading="lazy" width="720" height="405" alt=""><figcaption class="small-caption">Проверка электроники · Иллюстрация</figcaption></figure>
+ <div><h2 id="china-title">Автомобили<br>из Китая<span class="period">.</span></h2><p data-text="china"></p><a class="textlink" data-link="phone">Обсудить свою модель</a></div>
+</section>
+<section id="reviews" class="wrap review-section" aria-labelledby="reviews-title"><div class="review-heading"><span class="ya" aria-hidden="true">Я</span><h2 id="reviews-title">Отзывы</h2></div><p>Истории владельцев о диагностике, обслуживании и консультациях мастеров — в карточке сервиса.</p><a class="button outline" data-link="reviews">Читать на Яндекс Картах</a></section>
+<section id="contacts" class="contact-section"><div class="wrap contacts"><div><h2>Контакты<span class="period">.</span></h2><a class="contact-phone" data-link="phone" data-text="phone"></a></div><div class="contact-details"><div><span class="mono">Адрес</span><address><span data-text="city"></span>, <span data-text="street"></span></address></div><div><span class="mono">Часы работы</span><p data-text="hours"></p></div><div class="actions"><a class="button red" data-link="route"><svg class="icon"><use href="#pin"/></svg>Построить маршрут</a><a class="textlink" data-link="map">Карточка сервиса</a></div></div></div></section>
+</main>
+<footer class="wrap footer"><a class="wordmark" href="#top" aria-label="111 Сервис, в начало"><svg aria-hidden="true"><use href="#brand"/></svg><span>Сервис</span></a><span>Неофициальная демонстрационная концепция</span><a class="textlink" href="#top">Наверх</a></footer>
+<dialog id="viewer" aria-label="Галерея иллюстративных фотографий"><div class="viewer-head"><span class="mono">Иллюстративная фотосерия</span><button id="close-viewer" aria-label="Закрыть галерею" autofocus><svg class="icon"><use href="#close"/></svg></button></div><img id="viewer-photo" alt=""><div class="viewer-foot"><button data-slide="-1" aria-label="Предыдущий кадр"><svg class="icon"><use href="#prev"/></svg></button><span id="viewer-caption" aria-live="polite"></span><button data-slide="1" aria-label="Следующий кадр"><svg class="icon"><use href="#next"/></svg></button></div></dialog>
+</body></html>
