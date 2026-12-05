@@ -1,71 +1,62 @@
 <!doctype html>
-<html lang="ru">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex,nofollow,noarchive">
-  <meta name="theme-color" content="#f3f2ee">
-  <title>111 Сервис — автосервис в Иркутске · демоверсия</title>
-  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
-  <script defer src="config.js"></script>
-  <script defer src="app.js"></script>
-</head>
-<body>
-<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-  <symbol id="brand" viewBox="0 0 81 43"><path fill="currentColor" d="M7 2h20l-8 39H4l6-28H2zm26 0h20l-8 39H30l6-28h-8zm26 0h20l-8 39H56l6-28h-8z"/></symbol>
-  <symbol id="phone" viewBox="0 0 24 24"><path d="m8 3 2 5-2.6 2.4a14.7 14.7 0 0 0 6.2 6.2L16 14l5 2c1 4-1.6 6.4-5.3 5.1A21 21 0 0 1 2.9 8.3C1.6 4.6 4 2 8 3Z"/></symbol>
-  <symbol id="pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 12-7 12S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.4"/></symbol>
-  <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
-  <symbol id="prev" viewBox="0 0 24 24"><path d="m14 5-7 7 7 7"/></symbol>
-  <symbol id="next" viewBox="0 0 24 24"><path d="m10 5 7 7-7 7"/></symbol>
-  <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
-  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
-</svg>
-<a class="skip" href="#main">К содержанию</a>
-<header class="wrap header" id="top">
-  <a class="wordmark" href="#top" aria-label="111 Сервис, в начало"><svg aria-hidden="true"><use href="#brand"/></svg><span>Сервис</span></a>
-  <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span>Меню</span><i aria-hidden="true"></i></button>
-  <nav id="primary-nav" aria-label="Основная навигация"><a href="#services">Услуги</a><a href="#about">О сервисе</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a></nav>
-  <a class="head-phone" data-link="phone"><svg class="icon"><use href="#phone"/></svg><span data-text="phone"></span></a>
-</header>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>111 Сервис — диагностика и ремонт в Иркутске · демоверсия</title>
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#f6f5f1">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script></head><body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 12-7 12S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.4"/></symbol>
+<symbol id="time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><path d="m8 3 2 5-2.6 2.4a14.7 14.7 0 0 0 6.2 6.2L16 14l5 2c1 4-1.6 6.4-5.3 5.1A21 21 0 0 1 2.9 8.3C1.6 4.6 4 2 8 3Z"/></symbol>
+</svg><a class="skip" href="#main">К содержанию</a>
+<header id="top"><div class="wrap head"><a class="brand" href="#top" aria-label="111 Сервис, в начало"><svg aria-hidden="true" viewBox="0 0 84 40"><path fill="currentColor" d="M8 3h18l-9 34H2l6-23H0zm27 0h18l-9 34H29l6-23h-8zm27 0h18l-9 34H56l6-23h-8z"/></svg><span>Сервис</span></a>
+<nav aria-label="Основная навигация"><a href="#services">Услуги</a><a href="#about">Мастерская</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a></nav>
+<a class="head-tel" href="tel:+79646515333"><svg class="icon"><use href="#phone"/></svg>+7 (964) 651-53-33</a>
+<button id="menu" aria-label="Меню" aria-expanded="false" aria-controls="mobile-nav" hidden><span></span><span></span></button></div>
+<nav id="mobile-nav" aria-label="Мобильная навигация" hidden><a href="#services">Услуги</a><a href="#about">Мастерская</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a></nav></header>
 <main id="main">
-<section class="hero wrap" aria-labelledby="headline">
-  <div class="hero-copy">
-    <div class="eyeline"><i></i> Ремонт и обслуживание</div>
-    <h1 id="headline">Автосервис<br><span data-text="cityPhrase"></span><span class="period">.</span></h1>
-    <p class="lead" data-text="intro"></p>
-    <div class="actions"><a class="button red" data-link="phone"><svg class="icon"><use href="#phone"/></svg>Позвонить в сервис</a><a class="textlink" href="#services">Все услуги</a></div>
-    <div class="location-line"><span><svg class="icon"><use href="#pin"/></svg><span data-text="street"></span></span><span><svg class="icon"><use href="#clock"/></svg><span data-text="hours"></span></span></div>
-  </div>
-  <figure class="hero-figure">
-    <button class="hero-image" id="expand-photo" aria-label="Увеличить фотографию"><img id="hero-photo" fetchpriority="high" width="1440" height="960" alt=""><span class="expand"><svg class="icon"><use href="#expand"/></svg></span></button>
-    <figcaption class="filmbar">
-      <div class="frame-number"><b id="slide-number">01</b><span id="slide-total"></span></div>
-      <span class="film-title" id="slide-title" aria-live="polite"></span>
-      <div class="film-controls"><button data-slide="-1" aria-label="Предыдущий кадр"><svg class="icon"><use href="#prev"/></svg></button><button data-slide="1" aria-label="Следующий кадр"><svg class="icon"><use href="#next"/></svg></button></div>
-    </figcaption>
-    <div class="photo-note">Иллюстративная фотосерия</div>
-  </figure>
-</section>
-<section class="catalog section wrap" id="services" aria-labelledby="services-title">
-  <div class="section-head"><h2 id="services-title">Услуги<span class="period">.</span></h2><span class="mono" id="service-count"></span></div>
-  <div class="service-grid">
-    <figure class="service-figure"><img id="service-photo" loading="lazy" width="720" height="480" alt=""><figcaption class="small-caption" id="service-caption"></figcaption></figure>
-    <div id="service-list"></div>
-  </div>
-</section>
-<section id="about" class="about" aria-labelledby="about-title">
- <div class="wrap about-grid"><div class="about-copy"><h2 id="about-title">Мастерская<br><span data-text="streetPhrase"></span><span class="period">.</span></h2><p data-text="about"></p><a class="textlink" data-link="photos">Фотографии сервиса на Картах</a></div>
- <figure class="about-shot"><img data-photo="bay" loading="lazy" width="720" height="480" alt=""><figcaption class="small-caption">Ремонтный бокс · Иллюстрация</figcaption></figure></div>
-</section>
-<section class="china wrap section" aria-labelledby="china-title">
- <figure><img data-photo="electric" loading="lazy" width="720" height="405" alt=""><figcaption class="small-caption">Проверка электроники · Иллюстрация</figcaption></figure>
- <div><h2 id="china-title">Автомобили<br>из Китая<span class="period">.</span></h2><p data-text="china"></p><a class="textlink" data-link="phone">Обсудить свою модель</a></div>
-</section>
-<section id="reviews" class="wrap review-section" aria-labelledby="reviews-title"><div class="review-heading"><span class="ya" aria-hidden="true">Я</span><h2 id="reviews-title">Отзывы</h2></div><p>Истории владельцев о диагностике, обслуживании и консультациях мастеров — в карточке сервиса.</p><a class="button outline" data-link="reviews">Читать на Яндекс Картах</a></section>
-<section id="contacts" class="contact-section"><div class="wrap contacts"><div><h2>Контакты<span class="period">.</span></h2><a class="contact-phone" data-link="phone" data-text="phone"></a></div><div class="contact-details"><div><span class="mono">Адрес</span><address><span data-text="city"></span>, <span data-text="street"></span></address></div><div><span class="mono">Часы работы</span><p data-text="hours"></p></div><div class="actions"><a class="button red" data-link="route"><svg class="icon"><use href="#pin"/></svg>Построить маршрут</a><a class="textlink" data-link="map">Карточка сервиса</a></div></div></div></section>
-</main>
-<footer class="wrap footer"><a class="wordmark" href="#top" aria-label="111 Сервис, в начало"><svg aria-hidden="true"><use href="#brand"/></svg><span>Сервис</span></a><span>Неофициальная демонстрационная концепция</span><a class="textlink" href="#top">Наверх</a></footer>
-<dialog id="viewer" aria-label="Галерея иллюстративных фотографий"><div class="viewer-head"><span class="mono">Иллюстративная фотосерия</span><button id="close-viewer" aria-label="Закрыть галерею" autofocus><svg class="icon"><use href="#close"/></svg></button></div><img id="viewer-photo" alt=""><div class="viewer-foot"><button data-slide="-1" aria-label="Предыдущий кадр"><svg class="icon"><use href="#prev"/></svg></button><span id="viewer-caption" aria-live="polite"></span><button data-slide="1" aria-label="Следующий кадр"><svg class="icon"><use href="#next"/></svg></button></div></dialog>
+<div class="wrap">
+<section class="hero" aria-labelledby="main-title"><div class="scene"><picture><source media="(max-width:760px)" srcset="assets/workpost-mobile.webp"><img src="assets/workpost.webp" srcset="assets/workpost-sm.webp 720w, assets/workpost.webp 1440w" sizes="100vw" width="1440" height="960" alt="Иллюстрация рабочего поста. Механик осматривает тормозной узел автомобиля." fetchpriority="high"></picture></div>
+<div class="hero-copy"><p class="place"><svg class="icon"><use href="#pin"/></svg>Автосервис · Иркутск</p>
+<h1 id="main-title">Диагностика <br>и ремонт авто</h1>
+<p class="intro">Электрика, двигатель, ходовая и плановое ТО в мастерской на Баррикад.</p>
+<div class="actions"><a class="button primary" href="tel:+79646515333"><svg class="icon"><use href="#phone"/></svg>Позвонить в сервис</a><a class="secondary" href="#services"><span class="long-label">Подобрать услугу</span><span class="short-label">К услугам</span></a></div>
+</div><small class="photo-credit">Иллюстрация рабочего поста</small></section>
+<div class="visit"><div><svg class="icon"><use href="#pin"/></svg><div><small>Адрес мастерской</small><a href="https://yandex.ru/maps/org/111_servis/19782497673/">ул. Баррикад, 88Г</a></div></div>
+<div><svg class="icon"><use href="#time"/></svg><div><small>Время работы</small><strong>Пн–Пт, 10:00–19:00</strong></div></div>
+<a class="route" href="https://yandex.ru/maps/?rtext=~52.291575%2C104.350647&amp;rtt=auto">Маршрут в Картах</a></div>
+<section class="services section" id="services"><div class="catalog-intro"><h2>С чем нужна <br>помощь?</h2><p>Выберите, что происходит с машиной, или найдите работу по названию.</p>
+<div class="switch" hidden aria-label="Вид каталога" role="group"><button aria-pressed="true" data-mode="symptoms">По проблеме</button><button aria-pressed="false" data-mode="names">По услуге</button></div>
+<figure class="instrument"><img src="assets/scanner.webp" srcset="assets/scanner-sm.webp 720w, assets/scanner.webp 1440w" sizes="(max-width:760px) 1px, 30vw" width="1440" height="960" alt="Иллюстрация диагностического сканера на рабочем столе" loading="lazy"><figcaption>Диагностический сканер · Иллюстрация</figcaption></figure></div>
+<div class="service-list"><details class="service" name="service" open>
+<summary><span class="symptom">Горит Check Engine</span><span class="service-name">Компьютерная диагностика</span><i aria-hidden="true"></i></summary>
+<div class="answer"><p>Загорелся индикатор на панели или двигатель работает неровно? Диагностика помогает считать ошибки и определить, какой узел стоит проверить дальше.</p><div class="call-note"><b>Что сказать при звонке</b><span>Когда загорелся индикатор и как изменилось поведение машины.</span></div><a class="inline" href="tel:+79646515333">Уточнить стоимость по телефону</a></div></details>
+<details class="service" name="service" >
+<summary><span class="symptom">Сбоит электроника</span><span class="service-name">Автоэлектрика</span><i aria-hidden="true"></i></summary>
+<div class="answer"><p>Поиск неисправностей в электрике и электронных системах автомобиля. При обращении расскажите, какое оборудование перестало работать и когда это произошло.</p><div class="call-note"><b>Что сказать при звонке</b><span>Что перестало работать и появляется ли сбой после запуска.</span></div><a class="inline" href="tel:+79646515333">Уточнить стоимость по телефону</a></div></details>
+<details class="service" name="service" >
+<summary><span class="symptom">Пора на ТО</span><span class="service-name">ТО и замена масла</span><i aria-hidden="true"></i></summary>
+<div class="answer"><p>Плановое обслуживание и замена масла. Назовите модель, двигатель и пробег, чтобы мастер мог уточнить перечень работ и расходные материалы.</p><div class="call-note"><b>Что сказать при звонке</b><span>Год выпуска, двигатель, пробег и дату прошлого ТО.</span></div><a class="inline" href="tel:+79646515333">Уточнить стоимость по телефону</a></div></details>
+<details class="service" name="service" >
+<summary><span class="symptom">Двигатель работает неровно</span><span class="service-name">Ремонт двигателя</span><i aria-hidden="true"></i></summary>
+<div class="answer"><p>Проверка состояния двигателя, эндоскопия и работы с приводом ГРМ. Объём ремонта зависит от результатов диагностики.</p><div class="call-note"><b>Что сказать при звонке</b><span>При какой температуре и нагрузке появляются перебои.</span></div><a class="inline" href="tel:+79646515333">Уточнить стоимость по телефону</a></div></details>
+<details class="service" name="service" >
+<summary><span class="symptom">Слышен стук на неровностях</span><span class="service-name">Подвеска и рулевое управление</span><i aria-hidden="true"></i></summary>
+<div class="answer"><p>Стуки на неровностях и люфт в руле — повод проверить ходовую. Среди направлений мастерской — амортизаторы, шаровые опоры и рулевые рейки.</p><div class="call-note"><b>Что сказать при звонке</b><span>Откуда слышен звук и на какой дороге он появляется.</span></div><a class="inline" href="tel:+79646515333">Уточнить стоимость по телефону</a></div></details>
+<details class="service" name="service" >
+<summary><span class="symptom">Коробка переключается рывками</span><span class="service-name">Ремонт трансмиссии</span><i aria-hidden="true"></i></summary>
+<div class="answer"><p>Диагностика и ремонт коробки передач и сцепления. Сообщите тип коробки и опишите, при каких переключениях появляются шум или рывки.</p><div class="call-note"><b>Что сказать при звонке</b><span>Тип коробки и при каком переключении возникает рывок.</span></div><a class="inline" href="tel:+79646515333">Уточнить стоимость по телефону</a></div></details></div></section>
+</div>
+<section class="shop" id="about"><div class="wrap shop-grid"><div><h2>Мастерская <br>на Баррикад</h2><p>Здесь занимаются диагностикой, автоэлектрикой и механическим ремонтом. На вывеске мастерской отдельно указан ремонт автомобилей из Китая.</p><a class="inline" href="https://yandex.ru/maps/org/111_servis/19782497673/gallery/">Настоящие фотографии мастерской</a></div>
+<figure><img src="assets/electric.webp" srcset="assets/electric-sm.webp 720w, assets/electric.webp 1440w" sizes="(max-width:760px) 92vw, 35vw" width="1440" height="960" alt="Иллюстрация проверки электроники кроссовера" loading="lazy"><figcaption>Проверка электроники · Иллюстрация</figcaption></figure>
+<div id="reviews"><h3>Отзывы на Яндекс Картах</h3><div class="rating"><b>4,2</b><span>из 5<br>3 отзыва</span></div>
+<p>Анастасия П. описывает телефонную консультацию по подвеске Zeekr 001. Александр Тарасов рассказывает о замене масла и русификации Li Auto.</p><a class="inline" href="https://yandex.ru/maps/org/111_servis/19782497673/reviews/">Читать оригиналы отзывов</a><small>Проверено 5 декабря 2026 г.</small></div></div></section>
+<section class="wrap section faq"><div><h2>Перед визитом</h2><p class="faq-note">Какие данные понадобятся мастеру и что уточнить до поездки.</p></div><div><details><summary>Что подготовить к звонку?<i aria-hidden="true"></i></summary><p>Назовите марку, модель, год выпуска и пробег. Если на панели появилась ошибка, запишите её текст. Полезно знать, на холодном или прогретом автомобиле проявляется проблема.</p></details>
+<details><summary>Как узнать стоимость работ?<i aria-hidden="true"></i></summary><p>Сообщите модель и нужную операцию. Для планового ТО пригодится пробег. Если причина неисправности неизвестна, уточните стоимость диагностики и порядок согласования ремонта.</p></details>
+<details><summary>Можно ли приехать без записи?<i aria-hidden="true"></i></summary><p>Свободный пост и время приёма лучше уточнить по телефону перед выездом.</p></details>
+<details><summary>Какие работы доступны для Zeekr и Li Auto?<i aria-hidden="true"></i></summary><p>В отзывах описаны консультация по Zeekr 001 и обслуживание Li Auto. Назовите модель, год и нужную операцию — мастер уточнит, можно ли принять автомобиль.</p></details></div></section>
+<section class="contact" id="contacts"><div class="wrap contact-grid"><div><h2>Как добраться</h2><address>Иркутск, ул. Баррикад, 88Г</address><p>Пн–Пт, 10:00–19:00</p><div class="actions"><a class="button primary" href="https://yandex.ru/maps/?rtext=~52.291575%2C104.350647&amp;rtt=auto"><svg class="icon"><use href="#pin"/></svg>Построить маршрут</a><a class="inline" href="https://yandex.ru/maps/org/111_servis/19782497673/">Яндекс Карты</a></div></div><div class="call"><h3>Связаться с мастерской</h3><a href="tel:+79646515333">+7 (964) 651-53-33</a><p>Перед выездом уточните время приёма и въезд в бокс.</p><a class="inline" href="https://yandex.ru/maps/org/111_servis/19782497673/gallery/">Посмотреть фото въезда на Картах</a></div></div></section>
+</main><footer class="wrap"><a class="brand" href="#top" aria-label="111 Сервис, в начало"><svg aria-hidden="true" viewBox="0 0 84 40"><path fill="currentColor" d="M8 3h18l-9 34H2l6-23H0zm27 0h18l-9 34H29l6-23h-8zm27 0h18l-9 34H56l6-23h-8z"/></svg><span>Сервис</span></a><small>Неофициальная демонстрационная концепция сайта и фирменного знака</small></footer>
+<a class="quick-call" href="tel:+79646515333" hidden><svg class="icon"><use href="#phone"/></svg>Позвонить</a>
 </body></html>
