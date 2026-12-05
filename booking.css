@@ -1,0 +1,96 @@
+.booking-hero{display:grid;grid-template-columns:46% 54%;min-height:0;border-radius:0;background:#252b29}
+.booking-hero .hero-copy{width:auto;padding:clamp(28px,4vw,70px);align-self:center}
+.booking-hero .place{color:#e6e9e3}
+.booking-hero h1{font-size:clamp(2.5rem,4.35vw,4.65rem);max-width:16ch;line-height:1.04;margin:17px 0}
+.booking-hero .intro{font-size:clamp(1rem,1.15vw,1.15rem);line-height:1.52}
+.hero-art{position:relative;align-self:stretch;min-height:365px;overflow:hidden}
+.hero-art img{position:absolute;width:100%;height:100%;object-fit:cover;object-position:55% center}
+.hero-art figcaption{position:absolute;bottom:10px;right:10px;margin:0;padding:2px 6px;background:#1f2423dc;color:white}
+.visit{background:#e8e9e5}
+.services{grid-template-columns:0.72fr 1.28fr}
+.service summary{padding-inline:19px 45px}
+.answer{padding-left:19px}
+.book.inline{color:#ae261e}
+.catalog-intro .instrument{max-width:355px}
+.special{background:#272e2b;color:white;padding:clamp(32px,4vw,72px) 0}
+.special-grid,.split-title{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(24px,5vw,85px)}
+.special-grid img{width:100%;height:auto;max-height:300px;object-fit:cover}
+.special-grid figcaption{color:#c6ccc7}
+.special p,.split-title p{line-height:1.65;max-width:51ch;margin:16px 0;color:#dce1dc}
+.special a.book{color:white}
+.split-title p{color:var(--mute)}
+.gallery{display:grid;grid-template-columns:1.3fr .85fr 1fr;gap:14px;margin:24px 0 15px}
+.gallery img{width:100%;height:clamp(130px,16vw,270px);object-fit:cover;display:block;transition:filter .15s}
+.gallery a:hover img{filter:brightness(.9)}
+.journey{padding:clamp(38px,4vw,72px) 0;background:#e6e8e1}
+.journey p{color:var(--mute);margin:12px 0 26px}
+.journey ol{padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:visit;list-style:none}
+.journey li{counter-increment:visit;border-top:1px solid #939c92;padding-top:12px;font-weight:590}
+.journey li:before{content:counter(visit,decimal-leading-zero);color:var(--red);font:600 .94rem Golos,Arial,sans-serif;display:block;margin-bottom:12px}
+.reviews .split-title{grid-template-columns:1fr auto}.reviews small{display:block;color:var(--mute)}
+.review-list{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:24px}
+.review-list article{background:#fff;padding:clamp(18px,2vw,34px);display:flex;flex-direction:column;align-items:start;border-top:2px solid #646e65}
+.review-list h3{line-height:1.2}.review-list p{color:var(--mute);margin:16px 0 24px}.review-list strong{margin-top:auto}
+.review-list a{text-decoration:underline;text-underline-offset:2px}.faq{border-top:1px solid var(--line)}
+.map-load,.photo-controls button{border:1px solid currentColor;background:transparent;color:inherit;padding:9px 16px}
+.map-area{margin-top:22px}.map-area iframe{border:0;width:100%;height:220px}
+.bottom-bar{display:none}
+button.primary{border:0;font:600 .95rem Golos,Arial,sans-serif;cursor:pointer}
+dialog{border:0;padding:0;color:var(--ink);box-shadow:0 12px 55px #13181148}
+dialog::backdrop{background:#171d1acc}
+body:has(dialog[open]){overflow:hidden}
+#booking{width:min(510px,calc(100% - 24px));max-height:calc(100dvh - 26px);background:#fafaf7;overscroll-behavior:contain}
+.modal-top{display:flex;align-items:center;justify-content:space-between;background:#252b29;color:white;padding:5px 17px 5px 27px;position:sticky;top:0;z-index:1}
+.modal-top .brand{font-size:1.13rem}.modal-top .brand svg{width:42px}
+.dismiss{color:inherit;background:transparent;border:0;width:44px;height:44px;font-size:1.1rem}
+.modal-body{padding:24px clamp(17px,3vw,30px) 28px}.modal-body h2{font-size:2rem}
+.demo-info,.hint,.step-line,.optional summary,#receipt>p{font-size:.87rem}
+.demo-info,#receipt>p{color:var(--mute);margin:9px 0 17px}
+.step-line{display:flex;align-items:center;justify-content:space-between;gap:10px;border-block:1px solid var(--line);padding:10px 0;margin-bottom:16px;font-weight:580}
+.modal-body .inline{border:0;padding:3px 0;background:none;color:var(--red);font-size:.87rem}
+fieldset{min-width:0;margin:0;padding:0;border:0}
+form label{display:grid;gap:5px;font-weight:560;font-size:.92rem;margin:0 0 13px}
+input,select,textarea{width:100%;min-width:0;max-width:100%;background:#fff;border:1px solid #969e97;border-radius:3px;padding:10px;color:var(--ink);font:400 1rem/1.35 Golos,Arial,sans-serif;min-height:44px}
+textarea{resize:vertical}
+[aria-invalid=true]{border:2px solid var(--red)}
+.field-pair{display:grid;grid-template-columns:.94fr 1.06fr;gap:11px}
+.hint{margin:-5px 0 14px;color:var(--mute)}
+.optional summary{display:list-item;padding:8px 0;min-height:40px;list-style:disclosure-closed;text-decoration:underline;text-underline-offset:3px}
+.optional[open] summary{list-style:disclosure-open}.optional{border:0}
+.modal-body .actions{margin-top:16px;justify-content:space-between}.modal-body .actions .primary{margin-left:auto}
+.form-error{color:#9e211c;font-size:.92rem;font-weight:550;margin-top:8px}
+.sr{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.telegram{background:#e8eee8;padding:18px;border-left:3px solid #576d61;margin:15px 0}
+.telegram dl{display:grid;grid-template-columns:minmax(90px,.67fr) minmax(0,1.33fr);gap:6px 12px;font-size:.87rem;margin-bottom:0}
+.telegram dt{color:#475649}.telegram dd{margin:0;overflow-wrap:anywhere}
+button:disabled{opacity:.65;cursor:wait}
+#photo-dialog{width:min(860px,94vw);max-height:94dvh;color:white;background:#252b29;padding:12px}
+#photo-dialog .dismiss{display:block;margin-left:auto}
+#photo-dialog img{width:100%;max-height:63dvh;object-fit:contain}
+#photo-dialog p{text-align:center}.photo-controls{display:flex;justify-content:space-between;margin-top:8px}
+@media(min-width:761px) and (max-width:1000px){.hero-art{min-height:320px}.booking-hero{grid-template-columns:49% 51%}.booking-hero .hero-copy{padding:28px}.booking-hero h1{font-size:2.55rem}}
+@media(max-width:760px){
+.booking-hero{display:flex;flex-direction:column-reverse;align-items:stretch}
+.hero-art{height:clamp(139px,39vw,220px);min-height:0}.hero-art img{object-position:center 55%}
+.booking-hero .hero-copy{padding:18px 20px 24px;align-self:stretch}
+.booking-hero h1{font-size:clamp(2rem,7.7vw,2.7rem);margin:12px 0}
+.booking-hero .actions{margin-top:16px;gap:15px}
+.services,.special-grid,.split-title,.reviews .split-title,.review-list{grid-template-columns:1fr;gap:15px}
+.special-grid>div{grid-row:1}.special-grid img{max-height:235px}
+.gallery{display:flex;overflow-x:auto;scroll-snap-type:x proximity;padding:3px 3px 10px;margin-inline:-3px}
+.gallery figure{flex:0 0 76%;scroll-snap-align:start}.gallery img{height:160px}
+.journey ol{grid-template-columns:1fr 1fr;gap:17px}.journey li{font-size:.94rem}
+body{padding-bottom:calc(69px + env(safe-area-inset-bottom))}
+html{scroll-padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+.bottom-bar{display:grid;align-items:center;grid-template-columns:.85fr 1.15fr;position:fixed;inset:auto 0 0;background:#fff;border-top:1px solid var(--line);padding:8px 16px calc(8px + env(safe-area-inset-bottom));z-index:4}
+.bottom-bar a{display:flex;justify-content:center;align-items:center;gap:8px;min-height:44px;font-size:.94rem;font-weight:610;width:100%}
+body:has(dialog[open]) .bottom-bar{visibility:hidden}
+#booking{max-height:calc(100dvh - 12px);max-width:100%;width:min(500px,calc(100% - 12px))}
+}
+@media(max-width:360px){.head-tel{font-size:.77rem}.brand svg{width:45px}.hero-copy .secondary{font-size:.84rem}.field-pair{grid-template-columns:1fr;gap:0}.step-line{align-items:flex-start}.step-line .inline{max-width:100px}}
+@media(prefers-reduced-motion:reduce){.gallery img{transition:none}}
+.service-search{margin-bottom:13px}.service-search label{font-size:.87rem;font-weight:580;display:block;margin-bottom:5px}
+.service-search input{border-color:var(--line);background:#fff;max-width:100%}
+#empty-services button{border:0;background:transparent;color:var(--red);padding:8px}
+.optional summary{list-style-position:inside}
+@media(max-width:500px){.field-pair{grid-template-columns:1fr;gap:0}}

@@ -30,13 +30,55 @@ modes.addEventListener("click", event => {
   }
 });
 
-const quickCall = document.querySelector(".quick-call");
-const hero = document.querySelector(".hero");
-const contacts = document.querySelector("#contacts");
-const observed = new Map();
-const observer = new IntersectionObserver(entries => {
-  for (const entry of entries) observed.set(entry.target, entry.isIntersecting);
-  quickCall.hidden = observed.get(hero) !== false || observed.get(contacts) !== false;
+const photoDialog = document.querySelector("#photo-dialog");
+const photos = [...document.querySelectorAll("[data-photo]")];
+let currentPhoto = 0;
+function changePhoto(index) {
+  currentPhoto = (index + photos.length) % photos.length;
+  const item = photos[currentPhoto];
+  const image = photoDialog.querySelector("img");
+  image.src = item.href;
+  image.alt = item.querySelector("img").alt;
+  photoDialog.querySelector("p").textContent = item.parentElement.querySelector("figcaption").textContent;
+}
+photos.forEach((item,index) => item.addEventListener("click", event => {
+  event.preventDefault();
+  changePhoto(index);
+  photoDialog.showModal();
+}));
+photoDialog.querySelector(".dismiss").addEventListener("click",()=>photoDialog.close());
+photoDialog.querySelectorAll("[data-dir]").forEach(button => button.addEventListener("click",()=>changePhoto(currentPhoto + Number(button.dataset.dir))));
+photoDialog.addEventListener("keydown",event=>{
+  if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
+    event.preventDefault();
+    changePhoto(currentPhoto + (event.key === "ArrowRight" ? 1 : -1));
+  }
 });
-observer.observe(hero);
-observer.observe(contacts);
+const mapLoader = document.querySelector(".map-load");
+mapLoader.hidden = false;
+mapLoader.addEventListener("click",()=>{
+  const map = document.createElement("iframe");
+  map.src = mapLoader.dataset.map;
+  map.title = "111 Сервис на Яндекс Картах";
+  map.referrerPolicy = "no-referrer";
+  mapLoader.replaceWith(map);
+  map.focus();
+});
+const search = document.querySelector("#find-service");
+const emptyResults = document.querySelector("#empty-services");
+search.parentElement.hidden = false;
+function filterServices() {
+  const query = search.value.toLocaleLowerCase("ru").trim();
+  let count = 0;
+  document.querySelectorAll(".service").forEach(row => {
+    row.hidden = !(row.textContent + " " + row.dataset.keywords).toLocaleLowerCase("ru").includes(query);
+    if (!row.hidden) count++;
+  });
+  emptyResults.hidden = count > 0;
+}
+search.addEventListener("input",filterServices);
+emptyResults.querySelector("button").addEventListener("click",()=>{
+  search.value = "";
+  filterServices();
+  search.focus();
+});
